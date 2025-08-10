@@ -1,0 +1,1 @@
+# Waste Collection API (Node.js + TypeScript + MySQL)\n\nSee /src for code.
