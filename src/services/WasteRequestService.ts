@@ -32,8 +32,8 @@ export class WasteRequestService {
         nextPickupDate.setMonth(preferredDate.getMonth() + 1);
         break;
       case 'unique':
-        // Para recolecciones únicas, no hay próxima fecha
-        nextPickupDate = null;
+        // Para recolecciones únicas, usamos la misma fecha preferida
+        nextPickupDate = new Date(preferredDate);
         break;
       default:
         throw new AppError('frecuencia no válida', 400);
