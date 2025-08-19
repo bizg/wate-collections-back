@@ -6,7 +6,7 @@ export const wasteRequestCreateSchema = z.object(
         estimatedWeight: z.coerce.number().positive().max(100000),
         frequency: z.enum(['unique', 'daily', 'weekly', 'biweekly', 'monthly']),
         preferredPickupDate: z.coerce.date(),
-        nextPickupDate: z.coerce.date(),
+        nextPickupDate: z.coerce.date().optional(),
         pickupAddress: z.string().min(5).max(255),
         additionalNotes: z.string().max(5000).optional() 
     }
